@@ -15,9 +15,9 @@ Cross-Browser Compatibility: Ensuring that all users get the same great experien
 
 ### 💻 Technologies I Work With
 
-**Languages:** JavaScript (ES6+), HTML5, CSS3, TypeScript
+**Languages:** HTML5, CSS3, JavaScript (ES6+), TypeScript
 
-**Frameworks/Libraries:** Svelte, SvelteKit, Vue.js, Tailwind CSS, Sass, PostCSS
+**Frameworks/Libraries:** Svelte, SvelteKit, Vue.js, React, Tailwind CSS, Sass, PostCSS
 
 **Tools:** Git, Vite, Gulp, Figma, VS Code, Postman, Insomnia
 
@@ -55,7 +55,8 @@ Continuous learner, always exploring new tech trends and tools to refine my craf
 
 **LinkedIn:** https://linkedin.com/in/mohamadadithya
 
-**Email:** mohamadadithya@gmail.com
+**Website:** https://haloadit.com
 
+**Email:** mohamadadithya@gmail.com
 
 Feel free to explore my projects, contribute, or get in touch. Let’s collaborate and build something amazing!
