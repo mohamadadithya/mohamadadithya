@@ -1,62 +1,34 @@
-# Hi there, I'm Mohamad Adithya 👋
+<h1 align="center">Hi, I'm Adithya 👋</h1>
 
-### Frontend Developer | Crafting Responsive, User-Centric Web Interfaces
+<p align="center">
+  Frontend developer from Jakarta, Indonesia. 5+ years building fast, accessible web interfaces.<br>
+  Lately also tinkering with Rust and native apps.
+</p>
 
-Welcome to my GitHub! I’m a Frontend Developer with over 5 years of experience creating clean, efficient, and engaging web solutions. My passion lies in blending creativity with functionality to develop seamless digital experiences that are both intuitive and visually appealing.
+<p align="center">
+  <a href="https://haloadit.com"><img src="https://img.shields.io/badge/Website-haloadit.com-111?style=flat-square" alt="Website"></a>
+  <a href="https://linkedin.com/in/mohamadadithya"><img src="https://img.shields.io/badge/LinkedIn-mohamadadithya-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mohamadadithya@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-### 🚀 What I Do
+### Stack
 
-Responsive Web Development: I specialize in building web applications that look and perform beautifully across all devices.
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,svelte,vue,react,tailwind,sass,vite,bun,rust,swift,figma&perline=12" alt="TypeScript, JavaScript, Svelte, Vue, React, Tailwind CSS, Sass, Vite, Bun, Rust, Swift, Figma">
+</p>
 
-Interactive UI Design: From concept to code, I bring user interfaces to life with smooth interactions and attention to detail.
+### Projects
 
-Cross-Browser Compatibility: Ensuring that all users get the same great experience, no matter which browser or device they use.
+| Project | What it is |
+| --- | --- |
+| [take-mine](https://github.com/mohamadadithya/take-mine) | Fully customizable dashboard for SvelteKit |
+| [holyfloe](https://github.com/mohamadadithya/holyfloe) | Typed React, Vue and Svelte wrappers for Lit web components, written in Rust |
+| [calendarify](https://github.com/mohamadadithya/calendarify) | Lightweight vanilla JS datepicker |
+| [muzyka](https://github.com/mohamadadithya/muzyka) | Music player component |
+| [holypdf](https://github.com/mohamadadithya/holypdf) | Offline PDF tools for Android with a Rust core |
+| [quranible-v2](https://github.com/mohamadadithya/quranible-v2) | Al-Quran website with transliteration and Indonesian translation |
 
+### Now
 
-### 💻 Technologies I Work With
-
-**Languages:** HTML5, CSS3, JavaScript (ES6+), TypeScript
-
-**Frameworks/Libraries:** Svelte, SvelteKit, Vue.js, React, Tailwind CSS, Sass, PostCSS
-
-**Tools:** Git, Vite, Gulp, Figma, VS Code, Postman, Insomnia
-
-**Version Control:** Git, GitHub
-
-
-### 📈 My Contributions
-
-Check out my pinned repositories to see the projects I’m proudest of! You’ll find:
-
-Dynamic and responsive web apps
-
-Custom UI components
-
-Side projects exploring new technologies
-
-
-### 🌱 Currently Learning
-
-Exploring backend development with Bun and Elysia.
-
-Enhancing my skills in performance optimization and accessibility.
-
-
-### 🏆 Highlights
-
-Over 5 years of professional and hobbyist experience.
-
-Collaborated on cross-functional teams to deliver high-impact projects.
-
-Continuous learner, always exploring new tech trends and tools to refine my craft.
-
-
-### 📫 Let’s Connect!
-
-**LinkedIn:** https://linkedin.com/in/mohamadadithya
-
-**Website:** https://haloadit.com
-
-**Email:** mohamadadithya@gmail.com
-
-Feel free to explore my projects, contribute, or get in touch. Let’s collaborate and build something amazing!
+- Learning backend with Bun and Elysia
+- Digging into performance and accessibility
