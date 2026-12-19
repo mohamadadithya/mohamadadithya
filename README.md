@@ -27,8 +27,3 @@
 | [muzyka](https://github.com/mohamadadithya/muzyka) | Music player component |
 | [holypdf](https://github.com/mohamadadithya/holypdf) | Offline PDF tools for Android with a Rust core |
 | [quranible-v2](https://github.com/mohamadadithya/quranible-v2) | Al-Quran website with transliteration and Indonesian translation |
-
-### Now
-
-- Learning backend with Bun and Elysia
-- Digging into performance and accessibility
