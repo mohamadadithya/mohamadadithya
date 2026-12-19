@@ -1,21 +1,11 @@
-<h1 align="center">Hi, I'm Adithya 👋</h1>
+# Hi, I'm Adithya 👋
 
-<p align="center">
-  Frontend developer from Jakarta, Indonesia. 5+ years building fast, accessible web interfaces.<br>
-  Lately also tinkering with Rust and native apps.
-</p>
+Frontend developer from Jakarta, Indonesia. 5+ years building fast, accessible web interfaces.<br>
+Lately also tinkering with Rust and native apps.
 
-<p align="center">
-  <a href="https://haloadit.com"><img src="https://img.shields.io/badge/Website-haloadit.com-111?style=flat-square" alt="Website"></a>
-  <a href="https://linkedin.com/in/mohamadadithya"><img src="https://img.shields.io/badge/LinkedIn-mohamadadithya-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mohamadadithya@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-### Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,svelte,vue,react,tailwind,sass,vite,bun,rust,swift,figma&perline=12" alt="TypeScript, JavaScript, Svelte, Vue, React, Tailwind CSS, Sass, Vite, Bun, Rust, Swift, Figma">
-</p>
+[![Website](https://img.shields.io/badge/Website-haloadit.com-111?style=flat-square)](https://haloadit.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamadadithya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamadadithya)
+[![Email](https://img.shields.io/badge/Email-say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamadadithya@gmail.com)
 
 ### Projects
 
